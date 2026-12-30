@@ -2,7 +2,7 @@
 title: Pierre Menard in the Age of AI
 description: Pierre Menard in the Age of AI.
 date: 2026-12-28
-draft: true
+draft: false
 ---
 > *"Cervantes' text and Menard's are verbally identical, but the second is almost infinitely richer."*
 >
